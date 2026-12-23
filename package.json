@@ -1,1 +1,0 @@
-{"name": "c16-node", "version": "1.0.0", "private": true, "scripts": {"build": "mkdir -p dist && echo c16-node > dist/index.html", "start": "node index.js"}, "dependencies": {"lodash": "4.17.15"}}
